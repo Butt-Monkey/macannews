@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://macannews.ru/n/331/</loc>
+    <lastmod>2026-12-22</lastmod>
+  </url>
+  <url>
     <loc>https://macannews.ru/n/330/</loc>
     <lastmod>2026-12-16</lastmod>
   </url>
@@ -235,9 +239,5 @@
   <url>
     <loc>https://macannews.ru/n/264/</loc>
     <lastmod>2026-06-26</lastmod>
-  </url>
-  <url>
-    <loc>https://macannews.ru/n/263/</loc>
-    <lastmod>2026-06-25</lastmod>
   </url>
 </urlset>
